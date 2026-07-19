@@ -1,0 +1,7 @@
+google-api-python-client==2.137.0
+google-auth==2.32.0
+google-auth-oauthlib==1.2.1
+beautifulsoup4==4.12.3
+twilio==9.2.3
+# Optional: only needed if USE_LLM_JUDGE=true
+anthropic==0.34.2

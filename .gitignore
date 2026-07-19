@@ -1,0 +1,11 @@
+# Never commit secrets or OAuth client files
+*client_secret*.json
+*.env
+.env
+token.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
